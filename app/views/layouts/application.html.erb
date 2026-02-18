@@ -1,15 +1,109 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>StarterApp</title>
+    <title>My Travel Log</title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
-
     <%= stylesheet_link_tag "application" %>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #f5f5f0;
+        color: #1a1a1a;
+        padding: 40px 20px;
+      }
+
+      .container {
+        max-width: 680px;
+        margin: 0 auto;
+      }
+
+      h1 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 8px;
+      }
+
+      h2 {
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin: 28px 0 12px;
+        color: #444;
+      }
+
+      a {
+        color: #2563eb;
+        text-decoration: none;
+      }
+
+      a:hover { text-decoration: underline; }
+
+      ul { list-style: none; padding: 0; }
+
+      ul li {
+        background: white;
+        border-radius: 10px;
+        padding: 14px 18px;
+        margin-bottom: 10px;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+      }
+
+      .btn {
+        display: inline-block;
+        background: #2563eb;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 8px;
+        font-size: 0.95rem;
+        font-weight: 500;
+        margin-top: 16px;
+        border: none;
+        cursor: pointer;
+      }
+
+      .btn:hover { background: #1d4ed8; text-decoration: none; }
+
+      .back-link {
+        display: inline-block;
+        margin-bottom: 20px;
+        color: #666;
+        font-size: 0.9rem;
+      }
+
+      form p { margin-bottom: 16px; }
+
+      label {
+        display: block;
+        font-weight: 500;
+        margin-bottom: 6px;
+        font-size: 0.9rem;
+      }
+
+      input[type="text"],
+      input[type="date"],
+      textarea {
+        width: 100%;
+        padding: 10px 14px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        font-size: 0.95rem;
+        font-family: 'Inter', sans-serif;
+        background: white;
+      }
+
+      textarea { height: 100px; resize: vertical; }
+
+      button { font-family: 'Inter', sans-serif; }
+    </style>
   </head>
 
   <body>
-    <%= yield %>
+    <div class="container">
+      <%= yield %>
+    </div>
   </body>
 </html>

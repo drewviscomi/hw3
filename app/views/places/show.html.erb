@@ -1,0 +1,20 @@
+<h1><%= @place["name"] %></h1>
+
+<a href="/places">← Back to all places</a>
+
+<h2>Journal Entries</h2>
+
+<% if @entries.empty? %>
+  <p>No entries yet.</p>
+<% else %>
+  <ul>
+    <% for entry in @entries %>
+      <li>
+        <strong><%= entry["title"] %></strong> — <%= entry["occurred_on"] %><br>
+        <%= entry["description"] %>
+      </li>
+    <% end %>
+  </ul>
+<% end %>
+
+<a href="/places/<%= @place["id"] %>/entries/new">Log a new entry</a>
